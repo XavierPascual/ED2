@@ -1,0 +1,1 @@
+GitLab es una plataforma de desarrollo de software que permite gestionar proyectos y trabajar en equipo utilizando Git.
