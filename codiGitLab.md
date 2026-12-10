@@ -1,0 +1,1 @@
+GitLab es una plataforma de orquestación inteligente para equipos que no están dispuestos a sacrificar velocidad ni control a medida que escalan la ingeniería de software con IA agente.
